@@ -4,7 +4,7 @@ const app = express();
 
 app.use(express.json());
 
-app.post('/get', (req, res) => {
+app.post('/calculate', (req, res) => {
     let array = req.body;
     res.status(200).send({
         message: 'prepared',
